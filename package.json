@@ -1,0 +1,8 @@
+{
+  "name": "fullstack-render",
+  "private": true,
+  "scripts": {
+    "build": "cd frontend && npm install && npm run build && cd ../backend && npm install && npm run build",
+    "start": "node backend/dist/server.js"
+  }
+}
